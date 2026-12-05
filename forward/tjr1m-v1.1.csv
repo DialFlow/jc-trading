@@ -74,3 +74,5 @@ date,contract,signal_et,direction,fill_et,fill,stop,risk_pts,exit,exit_et,r_net,
 2026-12-02,NQ,10:39,short,10:40,27299.5,27364.75,65.25,stop,10:56,-1.018,-398.70,"Asian high"
 2026-12-03,ES,,no trade,,,,,,,0,0,""
 2026-12-03,NQ,,no trade,,,,,,,0,0,""
+2026-12-04,ES,09:59,short,10:00,7344.25,7363.75,19.50,break-even,11:55,0.643,188.05,"London high"
+2026-12-04,NQ,10:15,short,10:16,26925.75,27003.5,77.75,stop,10:16,-1.015,-473.70,"London high"
