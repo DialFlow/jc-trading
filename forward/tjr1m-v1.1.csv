@@ -100,3 +100,5 @@ date,contract,signal_et,direction,fill_et,fill,stop,risk_pts,exit,exit_et,r_net,
 2026-12-21,NQ,,no trade,,,,,,,0,0,""
 2026-12-22,ES,,no trade,,,,,,,0,0,""
 2026-12-22,NQ,,no trade,,,,,,,0,0,""
+2026-12-23,ES,09:56,long,09:57,7405.25,7398,7.25,break-even,10:03,0.603,65.55,"09:15 low"
+2026-12-23,NQ,09:56,long,09:57,27944.25,27911.75,32.50,break-even,10:05,0.635,123.80,"08:45 low"
